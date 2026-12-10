@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anupasana Naturals | Handcrafted Ayurvedic Beauty (Redesign Prototype)</title>
+<meta name="description" content="Handcrafted, plant-powered skin, hair and body care rooted in Indian tradition.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav" id="nav">
+  <a class="logo" href="#top">Anupasana <span>Naturals</span></a>
+  <nav>
+    <a href="#ritual">Our ritual</a><a href="#ingredients">Ingredients</a><a href="#quiz">Find your match</a><a href="#shop">Shop</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <canvas id="petals" aria-hidden="true"></canvas>
+  <div class="hero-text">
+    <h1>Made by hand.<br>Rooted in <em>tradition.</em></h1>
+    <p>Skin, hair and body care crafted in small batches from plants your grandmother would recognise.</p>
+    <div class="cta"><a class="btn gold" href="#quiz">Find your routine</a><a class="btn ghost" href="#shop">Browse 18 products</a></div>
+  </div>
+  <p class="hint">Move your cursor. The petals follow.</p>
+</section>
+
+<section class="ritual" id="ritual">
+  <h2>From the field to your shelf</h2>
+  <div class="steps">
+    <article class="step"><h3>Gathered</h3><p>Botanicals chosen for how they have been used in Indian homes for generations.</p></article>
+    <article class="step"><h3>Handcrafted</h3><p>Mixed fresh in small batches, with modern plant science guiding the formula.</p></article>
+    <article class="step"><h3>Made for you</h3><p>Every product suits everyone, and can be customised to your skin or hair on request.</p></article>
+  </div>
+</section>
+
+<section class="ingredients" id="ingredients">
+  <h2>Ingredients worth knowing</h2>
+  <p class="sub">Tap a botanical to learn how it is traditionally used.</p>
+  <div class="ing-grid" id="ingGrid"></div>
+  <p class="note">Sample copy for the prototype. The brand should confirm every ingredient claim.</p>
+</section>
+
+<section class="quiz" id="quiz">
+  <div class="quiz-box">
+    <h2>What does your routine need?</h2>
+    <div id="quizBody"></div>
+  </div>
+</section>
+
+<section class="shop" id="shop">
+  <h2>The collection</h2>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="why">
+  <div>
+    <h2>Beauty that is pure, personal and purposeful</h2>
+    <p>In a world of mass-produced, chemical-laden products, Anupasana Naturals offers handcrafted, freshly made, plant-powered care that honours tradition and embraces modern precision.</p>
+  </div>
+  <ul>
+    <li>Chemical-free living</li><li>Freshly handcrafted</li><li>Customisable to your needs</li><li>Sustainable and conscious</li>
+  </ul>
+</section>
+
+<footer id="contact">
+  <div>
+    <h2>Stay close to nature</h2>
+    <form id="news"><label for="email" class="sr">Email</label><input id="email" type="email" placeholder="Your email" required><button class="btn gold">Subscribe</button></form>
+    <p id="newsMsg" role="status"></p>
+  </div>
+  <div class="contact">
+    <a href="https://wa.me/919398212214?text=Hi%20Anupasana%20Naturals%2C%20I%27d%20like%20to%20know%20more." target="_blank" rel="noopener">Chat on WhatsApp</a>
+    <a href="mailto:reachus@anupasna.com">reachus@anupasna.com</a>
+    <a href="https://www.instagram.com/anupasananaturals" target="_blank" rel="noopener">Instagram</a>
+    <small>India, USA, Canada, UK, Australia, Germany</small>
+  </div>
+  <small class="copy">Redesign prototype. Not the live site. Product images load from anupasna.com.</small>
+</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="x" id="mClose" aria-label="Close">&times;</button>
+    <img id="mImg" alt="">
+    <div><h3 id="mTitle"></h3><p id="mTags"></p>
+      <a class="btn gold" id="mLink" target="_blank" rel="noopener">View full details</a>
+      <a class="btn ghost dark" id="mWa" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
